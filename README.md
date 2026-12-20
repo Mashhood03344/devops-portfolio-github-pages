@@ -15,4 +15,3 @@ After deployment, open the published URL in a private window. Confirm the dark b
 Chromium checks passed at 320, 390, 810 and 1440 pixels for stylesheet loading, horizontal overflow, article count and navigation.
 
 [Desktop preview](docs/1440.png) shows the two-column introduction and four rows. [Mobile preview](docs/390.png) shows the stacked layout.
-# devops-portfolio-github-pages
