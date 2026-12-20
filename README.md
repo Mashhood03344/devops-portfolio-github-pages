@@ -1,17 +1,20 @@
-# Delivery notes · Elevate Labs Task 6
+# Portfolio website on GitHub Pages
 
-I built a responsive static site documenting four DevOps lessons. Open [index.html](index.html) locally to preview it. The page uses [CSS](style.css) and inline SVG. Relative paths keep assets under the repository URL.
+Elevate Labs · DevOps Task 5
 
-## Publishing
+This repository contains a responsive HTML and CSS portfolio published through GitHub Pages. Changes move through a feature branch and pull request before publication. The live site is checked at desktop and mobile widths.
 
-![Deployment flow from feature branch through review and main to GitHub Pages](docs/architecture.png)
+![Delivery workflow from feature branch through GitHub Pages to desktop and mobile browsers](docs/architecture.png)
 
-Merge the site into main. In Settings → Pages, choose **Deploy from a branch**, select **main** and **/ (root)**, then save. The empty .nojekyll file lets Pages serve the static files directly.
+## Review the implementation
 
-After deployment, open the published URL in a private window. Confirm the dark background, all four notes and both navigation links. To roll back, revert the release through a pull request and verify the previous version after redeployment.
+| Guide | Evidence |
+| --- | --- |
+| [Website implementation](docs/website-implementation.md) | Branch setup, HTML, responsive CSS and local preview |
+| [Release and validation](docs/github-pages-deployment.md) | Pull request, merge, Pages settings, deployment and live browser checks |
 
-## Local verification
+## Preview and publish
 
-Chromium checks passed at 320, 390, 810 and 1440 pixels for stylesheet loading, horizontal overflow, article count and navigation.
+Open the site's index.html in a browser to preview the page locally. Resize the window and check that text remains readable and links remain usable.
 
-[Desktop preview](docs/1440.png) shows the two-column introduction and four rows. [Mobile preview](docs/390.png) shows the stacked layout.
+To find the published URL, open **Settings → Pages** in the GitHub repository and follow **Visit site**. Compare the live page with the local preview, including the stylesheet and any linked assets.
